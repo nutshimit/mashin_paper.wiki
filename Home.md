@@ -1,4 +1,4 @@
-# Mashin: An Advanced and Encapsulated Infrastructure as Code Platform
+**Mashin: An Advanced and Encapsulated Infrastructure as Code Platform**
 
 Mashin is a cutting-edge infrastructure as code (IaC) platform engineered to deliver a safe and encapsulated environment for managing and deploying infrastructure resources. Constructed on top of deno-core in Rust, Mashin utilizes the V8 JavaScript runtime, enabling developers to author and execute JavaScript and TypeScript code within a fully confined environment.
 
