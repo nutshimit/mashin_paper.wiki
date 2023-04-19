@@ -1,15 +1,11 @@
-In the rapidly evolving world of infrastructure as code, Mashin stands out as an advanced and encapsulated platform that offers numerous advantages over traditional IaC solutions. 
+# Mashin: An Advanced and Encapsulated Infrastructure as Code Platform
 
-This thesis aims to provide a comprehensive understanding of Mashin, its underlying technologies, and its unique features. 
+Mashin is a cutting-edge infrastructure as code (IaC) platform engineered to deliver a safe and encapsulated environment for managing and deploying infrastructure resources. Constructed on top of deno-core in Rust, Mashin utilizes the V8 JavaScript runtime, enabling developers to author and execute JavaScript and TypeScript code within a fully confined environment.
 
-For readers who may require additional information or references, we encourage you to consult the link provided below.
+The platform's modular design is built upon Rust crates, facilitating effortless extension and customization. Providers, which are comparable to Terraform providers, are authored in Rust and compiled into dynamic libraries that can be loaded by the engine on various operating systems. This method simplifies provider development and guarantees cross-platform compatibility.
 
-1. [Introduction](./1.-Introduction)
-2. [Mashin Engine Architecture](./2.-Mashin-Engine-Architecture)
-3. [Providers and Plugins](./3.-Providers-and-Plugins)
-4. [eDSL and Proc-macros](./4.-eDSL-and-Proc-macros)
-5. [Remote Module Loading and Execution](./5.-Remote-Module-Loading-and-Execution)
-6. [Resource Management and CRUD Operations](./6.-Resource-Management-and-CRUD-Operations)
-7. [Use Cases and Benefits](./7.-Use-Cases-and-Benefits)
-8. [Comparison with Terraform and Other IaC Solutions](./8.-Comparison-with-Terraform-and-Other-IaC-Solutions)
-9. [Conclusion](./9.-Conclusion)
+Mashin adopts a contemporary development experience by implementing an embedded domain-specific language (eDSL) and procedural macros (proc-macros) to optimize the creation and administration of resources and providers. The platform also supports remote module importing and execution, fostering code sharing and reusability.
+
+Safety and encapsulation are central to Mashin's design philosophy. By utilizing a granular permission system, the platform restricts access to external resources by default, necessitating users to explicitly grant access through command-line flags. Furthermore, providers are completely isolated and can only access their respective resource states, ensuring a controlled and secure setting for managing infrastructure resources.
+
+In comparison to established IaC solutions like Terraform, Mashin offers a variety of advantages, such as streamlined development, robust security features, and enhanced code sharing capabilities. With its emphasis on modern technologies and developer-friendly attributes, Mashin is a potent and adaptable choice for organizations pursuing an efficient and secure method for infrastructure management.
